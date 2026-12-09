@@ -42,10 +42,10 @@ const AnimatedCounter = ({ target, suffix = "" }) => {
 
 const LeftContent = () => {
   const stats = [
-    { value: 8,   suffix: "+", title: "Projects Completed"   },
-    { value: 2,   suffix: "",  title: "Internships Completed" },
-    { value: 7,   suffix: "+", title: "Technologies Mastered" },
-    { value: 100, suffix: "%", title: "Passion & Dedication"  },
+    { value: 8, suffix: "+", title: "Projects Completed" },
+    { value: 2, suffix: "", title: "Internships Completed" },
+    { value: 7, suffix: "+", title: "Technologies Mastered" },
+    { value: 100, suffix: "%", title: "Passion & Dedication" },
   ];
 
   return (
@@ -105,7 +105,9 @@ const LeftContent = () => {
           whileHover={{ scale: 1.05, y: -3 }}
           whileTap={{ scale: 0.95 }}
           onClick={() =>
-            document.getElementById("projects")?.scrollIntoView({ behavior: "smooth" })
+            document
+              .getElementById("projects")
+              ?.scrollIntoView({ behavior: "smooth" })
           }
           className="bg-bg-text text-bg-color px-6 py-4 rounded-full
           flex items-center gap-2 border border-bg-text
@@ -118,11 +120,11 @@ const LeftContent = () => {
         <motion.a
           whileHover={{ scale: 1.05, y: -3 }}
           whileTap={{ scale: 0.95 }}
-          href="/Guhan_Resume.pdf"
-          download="Guhan_Resume.pdf"
+          href="/Guhan_M_Resume.pdf"
+          download="Guhan_M_Resume.pdf"
           className="border border-bg-text text-bg-text px-6 py-4
-          rounded-full flex items-center gap-2
-          hover:bg-bg-text hover:text-bg-color transition-all duration-300"
+  rounded-full flex items-center gap-2
+  hover:bg-bg-text hover:text-bg-color transition-all duration-300"
         >
           Download Resume
           <FaDownload />
